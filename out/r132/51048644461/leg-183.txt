@@ -1,0 +1,4 @@
+LEGIP 183 20.64.8.151
+LEG 183 ATT 0 DEN rc=255 dt=5.4 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 183 ATT 1 DEN rc=255 dt=5.4 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
+LEG 183 ATT 2 DEN rc=255 dt=3.3 user=root OUT root@76.13.167.31: Permission denied (publickey,password).
