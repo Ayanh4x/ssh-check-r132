@@ -1,0 +1,9 @@
+LEGIP 211 135.119.38.84
+LEG 211 ATT 0 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 1 DEN rc=255 dt=4.7 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 2 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 3 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 4 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 5 DEN rc=255 dt=4.7 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 6 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 211 ATT 7 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
