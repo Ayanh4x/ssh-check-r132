@@ -1,0 +1,9 @@
+LEGIP 188 172.202.126.98
+LEG 188 ATT 0 DEN rc=255 dt=4.7 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 188 ATT 1 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 188 ATT 2 DEN rc=255 dt=4.7 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 188 ATT 3 DEN rc=255 dt=4.7 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 188 ATT 4 DEN rc=255 dt=4.6 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 188 ATT 5 INC rc=255 dt=0.3 user=ubuntu OUT kex_exchange_identification: read: Connection reset by peer
+LEG 188 ATT 6 DEN rc=255 dt=3.0 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
+LEG 188 ATT 7 DEN rc=255 dt=4.7 user=ubuntu OUT ubuntu@76.13.167.31: Permission denied (publickey,password).
